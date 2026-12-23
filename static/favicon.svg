@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#110d15"/><svg xmlns="http://www.w3.org/2000/svg" width="54" height="36" x="5" y="14" viewBox="0 0 52.916665 35.079674">  <g
+     transform="translate(245.19674,-28.474866)"
+     id="layer1">
+    <g
+       transform="matrix(2.8329152,0,0,2.8329152,449.42487,-116.49008)"
+       id="g5002">
+      <g
+         id="g194"
+         transform="matrix(0.35277777,0,0,-0.35277777,-237.98986,51.171687)">
+        <path
+           d="m 0,0 18.371,-32.385 c 1.181,-1.426 3.343,-2.716 4.941,-2.716 h 9.208 l -17.782,31.584 -0.11,0.005 C 13.716,-1.812 11.035,0 9.141,0 Z"
+           style="fill:#b197be;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path196" />
+      </g>
+      <g
+         id="g198"
+         transform="matrix(0.35277777,0,0,-0.35277777,-242.96614,63.554503)">
+        <path
+           d="m 0,0 h 4.505 c 9.101,0 16.61,6.984 17.693,16 L 11.363,35.101 V 18.252 c 0,-3.877 -3.072,-7.02 -6.858,-7.02 H -6.323 Z"
+           style="fill:#b197be;fill-opacity:1;fill-rule:nonzero;stroke:none"
+           id="path200" />
+      </g>
+    </g>
+  </g>
+</svg></svg>
